@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formato Campeão — Suellen Warmling</title>
+  <meta name="description" content="A estratégia para descobrir o formato de vídeo que funciona no seu nicho e transformar o Instagram em canal de aquisição previsível para o seu negócio." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Formato Campeão — Suellen Warmling" />
+  <meta property="og:description" content="Transforme o Instagram em canal de aquisição previsível para o seu negócio. Método da Suellen Warmling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://suellenwarmling.com.br/wp-content/uploads/2025/05/BG1.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Formato Campeão — Suellen Warmling" />
+  <meta name="twitter:description" content="Transforme o Instagram em canal de aquisição previsível para o seu negócio." />
+  <meta name="twitter:image" content="https://suellenwarmling.com.br/wp-content/uploads/2025/05/BG1.webp" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --laranja: #FC4C04;
+      --preto: #0A0A0A;
+      --preto-card: #111111;
+      --creme: #FCE9D9;
+      --verde: #22C55E;
+      --verde-hover: #16A34A;
+      --branco: #FFFFFF;
+      --cinza-texto: rgba(255,255,255,0.55);
+      --cinza-borda: rgba(255,255,255,0.08);
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--preto); color: var(--branco); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+
+    .label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 10px; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--laranja); margin-bottom: 20px;
+    }
+    .label::before { content: ''; display: block; width: 20px; height: 1.5px; background: var(--laranja); flex-shrink: 0; }
+    .label--light { color: rgba(255,255,255,0.3); }
+    .label--light::before { background: rgba(255,255,255,0.15); }
+
+    h2 { font-family: 'Instrument Serif', serif; font-size: clamp(34px, 5.5vw, 52px); font-weight: 400; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 20px; }
+    h2 strong { font-weight: 400; font-style: italic; color: var(--laranja); }
+
+    p { font-size: 16px; color: var(--cinza-texto); margin-bottom: 16px; line-height: 1.8; }
+    p strong { color: rgba(255,255,255,0.9); font-weight: 600; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--creme);
+      padding: 80px 28px 80px;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(to right, transparent, rgba(252,76,4,0.3), transparent);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(16,16,16,0.08); border: 1px solid rgba(16,16,16,0.1);
+      border-radius: 40px; padding: 8px 18px;
+      font-size: 11px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--preto); margin-bottom: 40px;
+    }
+    .hero-eyebrow span { width: 6px; height: 6px; border-radius: 50%; background: var(--laranja); display: inline-block; }
+
+    .hero-titulo {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(52px, 11vw, 112px);
+      font-weight: 400; line-height: 0.9;
+      letter-spacing: -3px; color: var(--preto);
+      text-transform: uppercase; margin-bottom: 28px;
+    }
+    .hero-titulo em { font-style: italic; color: var(--laranja); display: block; }
+
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 19px); font-weight: 500;
+      color: rgba(10,10,10,0.6); max-width: 520px; margin: 0 auto 48px; line-height: 1.6;
+    }
+    .hero-sub strong { color: var(--preto); font-weight: 700; }
+
+    .btn-cta-hero {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--verde); color: #fff;
+      font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px;
+      padding: 20px 48px; border-radius: 6px; text-decoration: none;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      max-width: 400px; width: 100%;
+    }
+    .btn-cta-hero:hover { background: var(--verde-hover); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(34,197,94,0.3); }
+    .hero-nota { font-size: 12px; color: rgba(10,10,10,0.4); font-weight: 500; margin-top: 14px; letter-spacing: 0.5px; }
+
+    /* ── DADOS ── */
+    .dados {
+      background: var(--preto);
+      border-bottom: 1px solid var(--cinza-borda);
+      padding: 0;
+    }
+    .dados-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-left: 1px solid var(--cinza-borda);
+    }
+    @media (max-width: 600px) { .dados-grid { grid-template-columns: 1fr; } }
+    .dado-item {
+      padding: 40px 32px;
+      border-right: 1px solid var(--cinza-borda);
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .dado-num {
+      font-family: 'Instrument Serif', serif;
+      font-size: 48px; font-style: italic;
+      color: var(--laranja); line-height: 1; display: block; margin-bottom: 8px;
+    }
+    .dado-desc { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.5; margin: 0; }
+
+    /* ── SEÇÕES BASE ── */
+    section { padding: 96px 28px; }
+
+    .destaque-quote {
+      border-left: 2px solid var(--laranja);
+      padding: 20px 24px; margin: 28px 0;
+    }
+    .destaque-quote p {
+      font-family: 'Instrument Serif', serif;
+      font-size: 20px; font-style: italic;
+      color: rgba(255,255,255,0.9); line-height: 1.5; margin: 0;
+    }
+
+    /* ── DOR ── */
+    .dor { background: #080808; border-bottom: 1px solid var(--cinza-borda); }
+    .dor-items { display: flex; flex-direction: column; gap: 1px; margin-top: 52px; border: 1px solid var(--cinza-borda); border-radius: 12px; overflow: hidden; }
+    .dor-item { display: flex; align-items: flex-start; gap: 24px; padding: 26px 28px; background: var(--preto-card); border-top: 1px solid var(--cinza-borda); transition: background 0.2s; }
+    .dor-item:first-child { border-top: none; }
+    .dor-item:hover { background: #161616; }
+    .dor-num { font-family: 'Instrument Serif', serif; font-size: 13px; font-style: italic; color: var(--laranja); opacity: 0.5; min-width: 22px; flex-shrink: 0; padding-top: 2px; }
+    .dor-text { font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.7); margin: 0; line-height: 1.6; }
+
+    /* ── FRASE ── */
+    .frase-sec {
+      background: var(--laranja); padding: 96px 28px; text-align: center; position: relative; overflow: hidden;
+    }
+    .frase-sec::before {
+      content: '"'; position: absolute;
+      font-family: 'Instrument Serif', serif; font-size: 500px;
+      color: rgba(255,255,255,0.05); line-height: 1;
+      top: -60px; left: 50%; transform: translateX(-50%);
+      pointer-events: none; user-select: none;
+    }
+    .frase-sec blockquote {
+      position: relative; z-index: 1;
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(26px, 4.5vw, 44px); font-weight: 400; line-height: 1.25;
+      color: var(--preto); max-width: 680px; margin: 0 auto;
+    }
+    .frase-sec blockquote em { color: var(--branco); font-style: italic; }
+
+    /* ── DIAGNÓSTICO ── */
+    .diagnostico { background: var(--preto-card); border-bottom: 1px solid var(--cinza-borda); }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    @media (max-width: 620px) { .grid-2 { grid-template-columns: 1fr; gap: 40px; } }
+
+    /* ── PASSOS ── */
+    .passos { display: flex; flex-direction: column; gap: 0; margin-top: 52px; }
+    .passo { display: grid; grid-template-columns: 72px 1fr; padding: 36px 0; border-bottom: 1px solid var(--cinza-borda); }
+    .passo:last-child { border-bottom: none; }
+    .passo-num { font-family: 'Instrument Serif', serif; font-size: 13px; font-style: italic; color: rgba(255,255,255,0.2); padding-top: 4px; }
+    .passo-body h3 { font-family: 'Instrument Serif', serif; font-size: 22px; color: var(--branco); margin-bottom: 10px; line-height: 1.25; }
+    .passo-body p { font-size: 15px; margin: 0; }
+    .passo-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--laranja); border: 1px solid rgba(252,76,4,0.3); padding: 4px 10px; border-radius: 40px; margin-bottom: 12px; }
+
+    /* ── VIRADA ── */
+    .virada { background: var(--preto); border-bottom: 1px solid var(--cinza-borda); }
+    .virada-frase {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(26px, 4vw, 38px); font-style: italic;
+      color: var(--branco); line-height: 1.3;
+      border-left: 2px solid var(--laranja); padding-left: 28px; margin-top: 8px;
+    }
+
+    /* ── PARA QUEM ── */
+    .para-quem { background: #080808; border-bottom: 1px solid var(--cinza-borda); }
+    .pq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 52px; }
+    @media (max-width: 560px) { .pq-grid { grid-template-columns: 1fr; } }
+    .pq-card { padding: 32px 28px; border-radius: 12px; border: 1px solid var(--cinza-borda); background: var(--preto-card); }
+    .pq-card.sim { border-color: rgba(34,197,94,0.2); background: rgba(34,197,94,0.04); }
+    .pq-card h3 { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 20px; }
+    .pq-card.sim h3 { color: var(--verde); }
+    .pq-card.nao h3 { color: rgba(255,255,255,0.25); }
+    .pq-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .pq-list li { display: flex; align-items: baseline; gap: 10px; font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+    .pq-card.sim .pq-list li::before { content: '✓'; color: var(--verde); font-weight: 700; font-size: 12px; flex-shrink: 0; }
+    .pq-card.nao .pq-list li::before { content: '×'; color: rgba(255,255,255,0.2); font-size: 14px; flex-shrink: 0; }
+
+    /* ── SUELLEN ── */
+    .suellen-sec { background: var(--preto-card); border-bottom: 1px solid var(--cinza-borda); }
+    .suellen-stats { display: flex; gap: 36px; flex-wrap: wrap; margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--cinza-borda); }
+    .suellen-stats .st strong { display: block; font-family: 'Instrument Serif', serif; font-size: 34px; font-style: italic; color: var(--branco); line-height: 1; margin-bottom: 4px; }
+    .suellen-stats .st span { font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.3); }
+
+    /* ── CTA FINAL ── */
+    .cta-sec { background: var(--creme); padding: 100px 28px; text-align: center; position: relative; overflow: hidden; }
+    .cta-sec::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 100%, rgba(252,76,4,0.12) 0%, transparent 65%); pointer-events: none; }
+    .cta-inner { position: relative; z-index: 1; }
+    .cta-titulo { font-family: 'Instrument Serif', serif; font-size: clamp(52px, 10vw, 108px); font-weight: 400; line-height: 0.88; letter-spacing: -3px; color: var(--preto); text-transform: uppercase; margin-bottom: 24px; }
+    .cta-titulo em { color: var(--laranja); font-style: italic; }
+    .cta-sub { font-size: 17px; color: rgba(10,10,10,0.55); max-width: 440px; margin: 0 auto 52px; font-weight: 500; line-height: 1.6; }
+    .preco-card { display: inline-block; background: var(--preto); border-radius: 14px; padding: 40px 56px; margin-bottom: 28px; text-align: center; border: 1px solid rgba(255,255,255,0.06); }
+    .preco-de { font-size: 13px; color: rgba(255,255,255,0.25); text-decoration: line-through; margin-bottom: 4px; }
+    .preco-por { font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 8px; }
+    .preco-valor { font-family: 'Instrument Serif', serif; font-size: 72px; font-style: italic; color: var(--verde); line-height: 1; margin-bottom: 10px; }
+    .preco-desc { font-size: 12px; color: rgba(255,255,255,0.25); letter-spacing: 0.5px; }
+    .btn-cta-final { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--verde); color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; padding: 20px 52px; border-radius: 6px; text-decoration: none; transition: background 0.25s, transform 0.2s, box-shadow 0.25s; max-width: 440px; width: 100%; }
+    .btn-cta-final:hover { background: var(--verde-hover); transform: translateY(-2px); box-shadow: 0 14px 44px rgba(34,197,94,0.3); }
+    .garantia { font-size: 12px; color: rgba(10,10,10,0.4); font-weight: 500; margin-top: 14px; letter-spacing: 0.5px; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--preto); text-align: center; padding: 36px 28px; border-top: 1px solid var(--cinza-borda); }
+    footer p { font-size: 12px; color: rgba(255,255,255,0.2); margin: 0; letter-spacing: 0.5px; }
+    footer a { color: rgba(255,255,255,0.3); text-decoration: none; }
+    footer a:hover { color: var(--laranja); }
+
+    @media (max-width: 640px) {
+      section { padding: 72px 20px; }
+      .passo { grid-template-columns: 48px 1fr; }
+      .preco-card { padding: 32px 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">
+        <span></span>
+        Guia Digital · Suellen Warmling
+      </div>
+
+      <h1 class="hero-titulo">
+        Formato<br>
+        <em>Campeão</em>
+      </h1>
+
+      <p class="hero-sub">
+        A estratégia para descobrir qual formato de vídeo <strong>já funciona no seu nicho</strong> e transformar o Instagram em canal de aquisição previsível para o seu negócio.
+      </p>
+
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 14px;">
+        <a href="#comprar" class="btn-cta-hero">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Quero o Formato Campeão
+        </a>
+        <p class="hero-nota">Acesso imediato · 100% digital · Aplique hoje mesmo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DADOS ═══ -->
+  <div class="dados">
+    <div class="dados-grid">
+      <div class="dado-item">
+        <span class="dado-num">78%</span>
+        <p class="dado-desc">das empreendedoras que aplicaram o método têm nível superior — e ainda assim o Instagram não crescia do jeito certo</p>
+      </div>
+      <div class="dado-item">
+        <span class="dado-num">Horas</span>
+        <p class="dado-desc">perdidas toda semana produzindo conteúdo que não traz cliente e não cresce o perfil de forma previsível</p>
+      </div>
+      <div class="dado-item">
+        <span class="dado-num">R$0</span>
+        <p class="dado-desc">de retorno por grande parte do investimento em conteúdo — porque sem formato certo, nem o algoritmo entende seu perfil</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ REALIDADE ═══ -->
+  <section style="background: var(--preto); border-bottom: 1px solid var(--cinza-borda);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;">
+        <div>
+          <div class="label">O cenário</div>
+          <h2>Seu negócio cresce.<br><strong>Seu Instagram, não.</strong></h2>
+          <p>Você tem empresa aberta, equipe, produto ou serviço funcionando. O negócio roda. Mas o Instagram parece sempre aquém do que deveria — e você sabe que ele poderia trazer muito mais clientes.</p>
+          <div class="destaque-quote">
+            <p>"Você já fez a parte mais difícil: construir um negócio real. O Instagram deveria ser o canal que escala tudo isso."</p>
+          </div>
+          <p>O problema não é o seu negócio. É que ninguém te mostrou como fazer o Instagram trabalhar no ritmo da sua operação.</p>
+        </div>
+        <div>
+          <p style="font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 24px;">O que está travando o crescimento</p>
+
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="padding: 20px 22px; background: var(--preto-card); border: 1px solid var(--cinza-borda); border-radius: 10px;">
+              <p style="font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.8); margin-bottom: 4px;">Sem padrão no conteúdo</p>
+              <p style="font-size: 13px; margin: 0;">Cada semana um formato diferente. O algoritmo não consegue classificar seu perfil.</p>
+            </div>
+            <div style="padding: 20px 22px; background: var(--preto-card); border: 1px solid var(--cinza-borda); border-radius: 10px;">
+              <p style="font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.8); margin-bottom: 4px;">Sem dados para decidir</p>
+              <p style="font-size: 13px; margin: 0;">Equipe posta no achismo, sem saber o que de fato converte seguidor em cliente.</p>
+            </div>
+            <div style="padding: 20px 22px; background: var(--preto-card); border: 1px solid var(--cinza-borda); border-radius: 10px;">
+              <p style="font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.8); margin-bottom: 4px;">Sem escala para o que funciona</p>
+              <p style="font-size: 13px; margin: 0;">Um vídeo vai bem. E ninguém sabe por quê, nem como repetir e amplificar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DOR ═══ -->
+  <section class="dor">
+    <div class="container">
+      <div class="label">Reconhece esse cenário?</div>
+      <h2>A frustração de quem<br><strong>tem negócio mas não tem resultado</strong> no Instagram</h2>
+      <div class="dor-items">
+        <div class="dor-item">
+          <span class="dor-num">01</span>
+          <p class="dor-text">Você ou sua equipe investe tempo produzindo Reels toda semana. Alguns chegam a boas métricas. Mas isso nunca se transforma em aumento real de clientes ou faturamento.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">02</span>
+          <p class="dor-text">Você vê concorrentes com negócios menores crescendo absurdamente no Instagram. Sabe que seu produto é melhor. Mas o perfil deles bombou e o seu está estagnado.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">03</span>
+          <p class="dor-text">Já contratou agência, freelancer ou social media. Veio conteúdo bonito, mas sem estratégia conectada ao negócio. O Instagram cresceu um pouco. As vendas, não.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">04</span>
+          <p class="dor-text">Você sabe que precisa de uma estratégia — não de mais conteúdo aleatório. Mas não encontrou ainda um caminho claro, validado, que encaixe na operação do seu negócio.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">05</span>
+          <p class="dor-text">Quando impulsiona uma publicação, o resultado é imprevisível. Às vezes vem engajamento, às vezes não vem nada. Você nunca sabe exatamente o que está funcionando para poder escalar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FRASE ═══ -->
+  <section class="frase-sec">
+    <div class="container">
+      <blockquote>
+        "Seu negócio já provou que funciona.<br>
+        <em>O Instagram precisa acompanhar esse ritmo.</em>"
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ═══ DIAGNÓSTICO ═══ -->
+  <section class="diagnostico">
+    <div class="container">
+      <div class="label">O diagnóstico</div>
+      <h2>Por que o Instagram<br><strong>não escala com seu negócio</strong></h2>
+
+      <div class="passos">
+
+        <div class="passo">
+          <div class="passo-num">01</div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem padrão</span>
+            <h3>O perfil não tem identidade de conteúdo</h3>
+            <p>Cada vídeo parece de uma conta diferente. Tutorial hoje, bastidor amanhã, promoção depois. O algoritmo não aprende quem você é. O cliente não sabe o que esperar. E sem expectativa, não há fidelidade.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num">02</div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem dados</span>
+            <h3>Decisões de conteúdo tomadas no achismo</h3>
+            <p>Você investe tempo e dinheiro em conteúdo sem saber o que realmente converte para o seu nicho, com o seu público. O que funciona para o concorrente pode não funcionar para você. E enquanto não houver dados do seu próprio perfil, é tentativa e erro com custo alto.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num">03</div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem escala</span>
+            <h3>Quando acerta, ninguém repete e amplifica</h3>
+            <p>Um vídeo vai extraordinariamente bem. E o próximo já é completamente diferente. O segredo de quem cresce de forma previsível é identificar o padrão vencedor e operacionalizar a repetição dele — com estratégia, não com sorte.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num">04</div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem ROI</span>
+            <h3>Conteúdo desconectado da aquisição de clientes</h3>
+            <p>Seguidores crescem. Vendas não acompanham. Porque crescer audiência sem uma estratégia de conversão conectada ao negócio é apenas vaidade de métricas. O Instagram precisa ter um papel claro no seu funil de vendas.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ VIRADA ═══ -->
+  <section class="virada">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;">
+        <div>
+          <div class="label">A virada</div>
+          <h2>O que muda quando<br><strong>você encontra o formato certo</strong></h2>
+          <p>Existe um padrão de vídeo que funciona para o seu nicho, com o seu tipo de cliente, no seu mercado. Não o de outra empresa. O seu.</p>
+          <p>Quando você o descobre, o Instagram deixa de ser um centro de custo e passa a ser um canal de aquisição com resultado mensurável, repetível e escalável.</p>
+          <p><strong>Menos tentativa e erro. Mais decisão baseada em dado. E um processo que qualquer pessoa da sua equipe consegue operar.</strong></p>
+        </div>
+        <div>
+          <p class="virada-frase">Instagram previsível é Instagram que vende todo mês, não só quando a sorte aparece.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PARA QUEM ═══ -->
+  <section class="para-quem">
+    <div class="container">
+      <div class="label">Para quem é</div>
+      <h2>Formato Campeão<br>é <strong>para você?</strong></h2>
+      <div class="pq-grid">
+        <div class="pq-card sim">
+          <h3>Para você</h3>
+          <ul class="pq-list">
+            <li>Tem empresa aberta com produto ou serviço já vendendo</li>
+            <li>Fatura e quer que o Instagram acompanhe esse crescimento</li>
+            <li>Tem equipe ou pretende ter — e quer uma estratégia replicável</li>
+            <li>Já tentou conteúdo aleatório e quer parar de depender de sorte</li>
+            <li>Quer ROI mensurável em cada real investido em conteúdo</li>
+            <li>Busca método, não mais uma dica solta sem contexto</li>
+          </ul>
+        </div>
+        <div class="pq-card nao">
+          <h3>Não é para você</h3>
+          <ul class="pq-list">
+            <li>Ainda não tem negócio rodando ou produto definido</li>
+            <li>Quer fórmula mágica sem nenhum esforço de implementação</li>
+            <li>Não está disposta a testar e analisar dados do próprio perfil</li>
+            <li>Não tem intenção de aparecer ou produzir vídeo nenhum</li>
+            <li>Quer alguém que faça tudo por você, não um método para aplicar</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SUELLEN ═══ -->
+  <section class="suellen-sec">
+    <div class="container">
+      <div class="label label--light">Quem criou</div>
+      <h2><strong>Suellen</strong><br>Warmling</h2>
+      <p>Especialista em marketing e comunicação desde 2010. Antes de se dedicar a empreendedores, trabalhou no marketing de grandes indústrias — onde aprendeu que resultado vem de método, não de achismo.</p>
+      <p>Criadora do <strong>Método Engrene</strong> e autora do livro <strong>"Apareça & Cresça"</strong>. Palestrante no Sebrae e em Associações Comerciais. Já ajudou mais de 35 mil empreendedores a crescer no Instagram com estratégia.</p>
+      <div class="suellen-stats">
+        <div class="st"><strong>+35mil</strong><span>Empreendedores</span></div>
+        <div class="st"><strong>+40</strong><span>Países</span></div>
+        <div class="st"><strong>+15 anos</strong><span>de experiência</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA FINAL ═══ -->
+  <section class="cta-sec" id="comprar">
+    <div class="cta-inner">
+      <div class="label" style="justify-content: center;">Garanta agora</div>
+      <h1 class="cta-titulo">
+        Formato<br><em>Campeão</em>
+      </h1>
+      <p class="cta-sub">A estratégia para descobrir o formato de vídeo que funciona no seu nicho e transformar o Instagram em canal de aquisição previsível.</p>
+
+      <div class="preco-card">
+        <p class="preco-de">De R$ 97</p>
+        <p class="preco-por">Por apenas</p>
+        <div class="preco-valor">R$ 17</div>
+        <p class="preco-desc">Acesso imediato · 100% digital · Aplique com sua equipe hoje</p>
+      </div>
+
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 14px;">
+        <a href="https://pay.hotmart.com/T104454133F?checkoutMode=10" class="btn-cta-final">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Quero o Formato Campeão
+        </a>
+        <p class="garantia">Compra 100% segura · Acesso imediato após pagamento</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <p>© 2026 Suellen Warmling · <a href="https://instagram.com/suellenwarmling" target="_blank">@suellenwarmling</a></p>
+  </footer>
+
+</body>
+</html>

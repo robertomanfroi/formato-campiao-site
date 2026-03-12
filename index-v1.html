@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formato Campeão — Suellen Warmling</title>
+  <meta name="description" content="Descubra qual formato de vídeo já funciona no seu perfil e pare de depender da sorte para crescer no Instagram. Método prático da Suellen Warmling." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Formato Campeão — Suellen Warmling" />
+  <meta property="og:description" content="Descubra qual formato de vídeo já funciona no seu perfil e pare de depender da sorte para crescer no Instagram." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://suellenwarmling.com.br/wp-content/uploads/2025/05/BG1.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Formato Campeão — Suellen Warmling" />
+  <meta name="twitter:description" content="Descubra qual formato de vídeo já funciona no seu perfil e cresça no Instagram com consistência." />
+  <meta name="twitter:image" content="https://suellenwarmling.com.br/wp-content/uploads/2025/05/BG1.webp" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --laranja: #FC4C04;
+      --laranja-suave: #FD6B2A;
+      --preto: #0A0A0A;
+      --preto-card: #111111;
+      --preto-borda: #1E1E1E;
+      --creme: #FCE9D9;
+      --creme-suave: #FDF3EC;
+      --verde: #22C55E;
+      --verde-hover: #16A34A;
+      --branco: #FFFFFF;
+      --cinza-texto: rgba(255,255,255,0.55);
+      --cinza-borda: rgba(255,255,255,0.08);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--preto);
+      color: var(--branco);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ════════════════════════════
+       UTILITÁRIOS
+    ════════════════════════════ */
+    .container { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+    .container--wide { max-width: 900px; margin: 0 auto; padding: 0 28px; }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--laranja);
+      margin-bottom: 20px;
+    }
+    .label::before {
+      content: '';
+      display: block;
+      width: 20px; height: 1.5px;
+      background: var(--laranja);
+      flex-shrink: 0;
+    }
+
+    .label--light {
+      color: rgba(255,255,255,0.35);
+    }
+    .label--light::before { background: rgba(255,255,255,0.2); }
+
+    h2 {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      margin-bottom: 20px;
+    }
+    h2 strong {
+      font-weight: 400;
+      font-style: italic;
+      color: var(--laranja);
+    }
+
+    p {
+      font-size: 16px;
+      color: var(--cinza-texto);
+      margin-bottom: 16px;
+      line-height: 1.8;
+    }
+    p strong { color: rgba(255,255,255,0.85); font-weight: 600; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ════════════════════════════
+       BOTÃO CTA
+    ════════════════════════════ */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--verde);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 20px 44px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      box-shadow: 0 0 0 0 rgba(34,197,94,0);
+      width: 100%;
+      max-width: 420px;
+    }
+    .btn-cta:hover {
+      background: var(--verde-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(34,197,94,0.3);
+    }
+    .btn-cta svg { flex-shrink: 0; }
+
+    /* ════════════════════════════
+       HERO
+    ════════════════════════════ */
+    .hero {
+      background: var(--creme);
+      position: relative;
+      overflow: hidden;
+      padding: 100px 28px 0;
+      text-align: center;
+    }
+
+    /* Noise texture overlay */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.5;
+    }
+
+    .hero-inner { position: relative; z-index: 2; }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16,16,16,0.08);
+      border: 1px solid rgba(16,16,16,0.12);
+      border-radius: 40px;
+      padding: 8px 18px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--preto);
+      margin-bottom: 40px;
+    }
+    .hero-eyebrow span {
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--laranja);
+    }
+
+    .hero-titulo {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(64px, 14vw, 140px);
+      font-weight: 400;
+      line-height: 0.88;
+      letter-spacing: -4px;
+      color: var(--preto);
+      text-transform: uppercase;
+      margin-bottom: 0;
+    }
+    .hero-titulo em {
+      font-style: italic;
+      color: var(--laranja);
+      display: block;
+    }
+
+    .hero-divider {
+      width: 1px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, rgba(16,16,16,0.2), transparent);
+      margin: 40px auto;
+    }
+
+    .hero-sub {
+      font-size: clamp(16px, 2.5vw, 19px);
+      font-weight: 500;
+      color: rgba(10,10,10,0.65);
+      max-width: 500px;
+      margin: 0 auto 48px;
+      line-height: 1.6;
+    }
+    .hero-sub strong { color: var(--preto); font-weight: 700; }
+
+    .hero-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 0;
+    }
+    .btn-cta-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--verde);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      padding: 18px 44px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      max-width: 380px;
+      width: 100%;
+    }
+    .btn-cta-hero:hover {
+      background: var(--verde-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(34,197,94,0.35);
+    }
+    .hero-nota {
+      font-size: 12px;
+      color: rgba(10,10,10,0.4);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-img-wrap {
+      margin-top: 72px;
+      position: relative;
+    }
+    .hero-img-wrap::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 50%;
+      background: var(--preto);
+      z-index: 0;
+    }
+    .hero-img {
+      position: relative;
+      z-index: 1;
+      max-width: 340px;
+      display: block;
+      margin: 0 auto;
+      border-radius: 16px 16px 0 0;
+      filter: drop-shadow(0 -20px 60px rgba(252,76,4,0.15));
+    }
+
+    /* ════════════════════════════
+       INTRO / O QUE É
+    ════════════════════════════ */
+    .intro {
+      background: var(--preto);
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    @media (max-width: 620px) {
+      .intro-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    .intro-stat {
+      padding: 28px;
+      border: 1px solid var(--cinza-borda);
+      border-radius: 12px;
+      background: var(--preto-card);
+      margin-top: 32px;
+    }
+    .intro-stat .num {
+      font-family: 'Instrument Serif', serif;
+      font-size: 56px;
+      font-weight: 400;
+      color: var(--laranja);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .intro-stat .desc { font-size: 13px; color: var(--cinza-texto); margin: 0; }
+
+    .destaque-quote {
+      border-left: 2px solid var(--laranja);
+      padding: 20px 24px;
+      margin: 32px 0;
+    }
+    .destaque-quote p {
+      font-family: 'Instrument Serif', serif;
+      font-size: 21px;
+      font-style: italic;
+      color: rgba(255,255,255,0.9);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* ════════════════════════════
+       DOR
+    ════════════════════════════ */
+    .dor {
+      background: #080808;
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .dor-items {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      margin-top: 52px;
+      border: 1px solid var(--cinza-borda);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .dor-item {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 22px 28px;
+      background: var(--preto-card);
+      transition: background 0.2s;
+    }
+    .dor-item:hover { background: #161616; }
+    .dor-item + .dor-item { border-top: 1px solid var(--cinza-borda); }
+    .dor-num {
+      font-family: 'Instrument Serif', serif;
+      font-size: 13px;
+      font-style: italic;
+      color: var(--laranja);
+      opacity: 0.6;
+      min-width: 20px;
+      flex-shrink: 0;
+    }
+    .dor-text {
+      font-size: 15px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.7);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* ════════════════════════════
+       FRASE IMPACTO
+    ════════════════════════════ */
+    .frase-sec {
+      background: var(--laranja);
+      padding: 100px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .frase-sec::before {
+      content: '"';
+      position: absolute;
+      font-family: 'Instrument Serif', serif;
+      font-size: 600px;
+      color: rgba(255,255,255,0.04);
+      line-height: 1;
+      top: -80px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      user-select: none;
+    }
+    .frase-sec blockquote {
+      position: relative;
+      z-index: 1;
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 400;
+      line-height: 1.25;
+      color: var(--preto);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .frase-sec blockquote em {
+      color: var(--branco);
+      font-style: italic;
+    }
+
+    /* ════════════════════════════
+       PASSOS / MÉTODO
+    ════════════════════════════ */
+    .metodo {
+      background: var(--preto);
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .metodo-intro {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 64px;
+      gap: 40px;
+    }
+    @media (max-width: 600px) {
+      .metodo-intro { flex-direction: column; align-items: flex-start; }
+    }
+    .metodo-intro h2 { margin-bottom: 0; }
+    .metodo-subtag {
+      font-size: 13px;
+      color: var(--cinza-texto);
+      font-weight: 500;
+      text-align: right;
+      flex-shrink: 0;
+    }
+    @media (max-width: 600px) { .metodo-subtag { text-align: left; } }
+
+    .passos { display: flex; flex-direction: column; gap: 0; }
+    .passo {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 0;
+      padding: 40px 0;
+      border-bottom: 1px solid var(--cinza-borda);
+      position: relative;
+    }
+    .passo:last-child { border-bottom: none; }
+    .passo-num-wrap {
+      padding-top: 4px;
+    }
+    .passo-num {
+      font-family: 'Instrument Serif', serif;
+      font-size: 13px;
+      font-style: italic;
+      color: rgba(255,255,255,0.2);
+      letter-spacing: 1px;
+    }
+    .passo-body h3 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--branco);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+    .passo-body p { font-size: 15px; margin-bottom: 16px; }
+    .passo-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--laranja);
+      border: 1px solid rgba(252,76,4,0.3);
+      padding: 4px 10px;
+      border-radius: 40px;
+      margin-bottom: 16px;
+    }
+    .bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .bullets li {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.5;
+    }
+    .bullets li::before {
+      content: '—';
+      color: var(--laranja);
+      font-size: 12px;
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+
+    /* ════════════════════════════
+       ANALOGIA
+    ════════════════════════════ */
+    .analogia {
+      background: var(--preto-card);
+      padding: 100px 28px;
+      border-top: 1px solid var(--cinza-borda);
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .analogia-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (max-width: 620px) {
+      .analogia-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    .analogia-frase {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(28px, 4.5vw, 42px);
+      font-style: italic;
+      color: var(--branco);
+      line-height: 1.25;
+      border-left: 2px solid var(--laranja);
+      padding-left: 28px;
+    }
+
+    /* ════════════════════════════
+       CICLO
+    ════════════════════════════ */
+    .ciclo {
+      background: var(--preto);
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+      text-align: center;
+    }
+    .ciclo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin: 56px 0 40px;
+      border: 1px solid var(--cinza-borda);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--cinza-borda);
+    }
+    @media (max-width: 540px) {
+      .ciclo-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .ciclo-item {
+      padding: 32px 20px;
+      background: var(--preto-card);
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .ciclo-item:hover { background: #161616; }
+    .ciclo-item .n {
+      font-family: 'Instrument Serif', serif;
+      font-size: 42px;
+      font-style: italic;
+      color: var(--laranja);
+      display: block;
+      margin-bottom: 6px;
+      opacity: 0.7;
+    }
+    .ciclo-item .lbl {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba(255,255,255,0.4);
+    }
+    .ciclo-conclusao {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(22px, 4vw, 32px);
+      font-style: italic;
+      color: var(--branco);
+      margin-bottom: 12px;
+    }
+
+    /* ════════════════════════════
+       PARA QUEM
+    ════════════════════════════ */
+    .para-quem {
+      background: #080808;
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .pq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 52px;
+    }
+    @media (max-width: 560px) {
+      .pq-grid { grid-template-columns: 1fr; }
+    }
+    .pq-card {
+      padding: 32px 28px;
+      border-radius: 12px;
+      border: 1px solid var(--cinza-borda);
+      background: var(--preto-card);
+    }
+    .pq-card.sim { border-color: rgba(34,197,94,0.2); background: rgba(34,197,94,0.04); }
+    .pq-card h3 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .pq-card.sim h3 { color: var(--verde); }
+    .pq-card.nao h3 { color: rgba(255,255,255,0.25); }
+    .pq-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .pq-list li {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.5;
+    }
+    .pq-card.sim .pq-list li::before { content: '✓'; color: var(--verde); font-weight: 700; font-size: 13px; flex-shrink: 0; }
+    .pq-card.nao .pq-list li::before { content: '×'; color: rgba(255,255,255,0.2); font-size: 14px; flex-shrink: 0; }
+
+    /* ════════════════════════════
+       SOBRE SUELLEN
+    ════════════════════════════ */
+    .suellen-sec {
+      background: var(--preto-card);
+      padding: 100px 28px;
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .suellen-layout {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 52px;
+      align-items: start;
+    }
+    @media (max-width: 620px) {
+      .suellen-layout { grid-template-columns: 1fr; gap: 36px; }
+    }
+    .suellen-foto-wrap {
+      position: relative;
+    }
+    .suellen-foto {
+      width: 200px;
+      height: 240px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--cinza-borda);
+      background: var(--preto);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 64px;
+    }
+    .suellen-foto img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: 70% center;
+    }
+    .suellen-foto-badge {
+      position: absolute;
+      bottom: -12px; right: -12px;
+      background: var(--laranja);
+      border-radius: 8px;
+      padding: 10px 14px;
+      text-align: center;
+    }
+    .suellen-foto-badge strong {
+      display: block;
+      font-family: 'Instrument Serif', serif;
+      font-size: 22px;
+      font-style: italic;
+      color: var(--branco);
+      line-height: 1;
+    }
+    .suellen-foto-badge span {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+    }
+    .suellen-bio h2 { margin-bottom: 16px; }
+    .suellen-stats {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      padding-top: 32px;
+      border-top: 1px solid var(--cinza-borda);
+    }
+    .suellen-stats .st strong {
+      display: block;
+      font-family: 'Instrument Serif', serif;
+      font-size: 32px;
+      font-style: italic;
+      color: var(--branco);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .suellen-stats .st span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ════════════════════════════
+       CTA FINAL
+    ════════════════════════════ */
+    .cta-sec {
+      background: var(--creme);
+      padding: 100px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-sec::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 100%, rgba(252,76,4,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-inner { position: relative; z-index: 1; }
+    .cta-titulo {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(52px, 10vw, 100px);
+      font-weight: 400;
+      line-height: 0.88;
+      letter-spacing: -3px;
+      color: var(--preto);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .cta-titulo em { color: var(--laranja); font-style: italic; }
+    .cta-sub {
+      font-size: 16px;
+      color: rgba(10,10,10,0.55);
+      max-width: 440px;
+      margin: 0 auto 56px;
+      font-weight: 500;
+    }
+
+    .preco-card {
+      display: inline-block;
+      background: var(--preto);
+      border-radius: 14px;
+      padding: 40px 56px;
+      margin-bottom: 28px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .preco-de {
+      font-size: 13px;
+      color: rgba(255,255,255,0.25);
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+    .preco-por {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 8px;
+    }
+    .preco-valor {
+      font-family: 'Instrument Serif', serif;
+      font-size: 72px;
+      font-style: italic;
+      color: var(--verde);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .preco-desc {
+      font-size: 12px;
+      color: rgba(255,255,255,0.25);
+      letter-spacing: 0.5px;
+    }
+
+    .cta-btn-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .btn-cta-final {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--verde);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      padding: 20px 52px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      max-width: 440px;
+      width: 100%;
+    }
+    .btn-cta-final:hover {
+      background: var(--verde-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 44px rgba(34,197,94,0.3);
+    }
+    .garantia {
+      font-size: 12px;
+      color: rgba(10,10,10,0.4);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* ════════════════════════════
+       FOOTER
+    ════════════════════════════ */
+    footer {
+      background: var(--preto);
+      text-align: center;
+      padding: 36px 28px;
+      border-top: 1px solid var(--cinza-borda);
+    }
+    footer p {
+      font-size: 12px;
+      color: rgba(255,255,255,0.2);
+      margin: 0;
+      letter-spacing: 0.5px;
+    }
+    footer a { color: rgba(255,255,255,0.35); text-decoration: none; }
+    footer a:hover { color: var(--laranja); }
+
+    /* ════════════════════════════
+       RESPONSIVE
+    ════════════════════════════ */
+    @media (max-width: 640px) {
+      .hero { padding: 80px 20px 0; }
+      .hero-titulo { letter-spacing: -2px; }
+      .passo { grid-template-columns: 48px 1fr; }
+      .preco-card { padding: 32px 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span></span>
+        Guia Digital · Suellen Warmling
+      </div>
+
+      <h1 class="hero-titulo">
+        Formato<br>
+        <em>Campeão</em>
+      </h1>
+
+      <div class="hero-divider"></div>
+
+      <p class="hero-sub">
+        A técnica prática para <strong>encontrar o formato de vídeo que já funciona no seu perfil</strong> e crescer no Instagram com consistência.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <a href="#comprar" class="btn-cta-hero">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Quero o Formato Campeão
+        </a>
+        <p class="hero-nota">Acesso imediato · 100% digital · PDF completo</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ REALIDADE ═══════════ -->
+  <section class="intro">
+    <div class="container">
+      <div class="intro-grid">
+        <div>
+          <div class="label">A realidade</div>
+          <h2>Você faz tudo.<br><strong>Sozinha.</strong></h2>
+          <p>Você atende, produz, entrega, responde mensagem, cuida do financeiro e ainda tem que aparecer no Instagram todo dia para não sumir do feed dos seus clientes.</p>
+          <div class="destaque-quote">
+            <p>"Não falta vontade. Falta um caminho claro que funcione com a vida que você já tem."</p>
+          </div>
+          <p>O problema não é você. É que ninguém te ensinou a fazer o Instagram trabalhar <em>para</em> o seu negócio, e não o contrário.</p>
+        </div>
+        <div>
+          <p style="color: rgba(255,255,255,0.4); font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 20px;">O que isso custa para você</p>
+          <div class="intro-stat">
+            <div class="num" style="font-size: 36px; line-height: 1.2;">Horas</div>
+            <p class="desc">perdidas toda semana gravando vídeos que não trazem cliente nenhum</p>
+          </div>
+          <div class="intro-stat" style="margin-top: 16px;">
+            <div class="num" style="font-size: 36px; line-height: 1.2;">Energia</div>
+            <p class="desc">gasta tentando entender o algoritmo enquanto o negócio precisa de você</p>
+          </div>
+          <div class="intro-stat" style="margin-top: 16px;">
+            <div class="num" style="font-size: 36px; line-height: 1.2;">Clientes</div>
+            <p class="desc">que poderiam ter chegado pelo Instagram, mas nunca encontraram você</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ DOR ═══════════ -->
+  <section class="dor">
+    <div class="container">
+      <div class="label">Isso soa familiar?</div>
+      <h2>A rotina de quem<br><strong>tenta crescer sozinha</strong></h2>
+      <div class="dor-items">
+        <div class="dor-item">
+          <span class="dor-num">01</span>
+          <p class="dor-text">Você passa horas gravando um Reels entre um atendimento e outro. Posta. Vai dormir. Acorda com 80 visualizações. E não entende o que fez de errado.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">02</span>
+          <p class="dor-text">Você vê um vídeo de outra página explodir, tenta fazer algo parecido no seu perfil, e não vai a lugar nenhum. Parece que o algoritmo favorece todo mundo menos você.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">03</span>
+          <p class="dor-text">Uma vez um vídeo foi bem de verdade. Mas você não sabe por quê. E nunca mais conseguiu repetir. Parece sorte, não estratégia.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">04</span>
+          <p class="dor-text">Você já tentou postar todo dia, postar menos, usar áudio viral, gravar sem áudio, mostrar bastidor, mostrar produto. Nada parece funcionar de forma consistente.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">05</span>
+          <p class="dor-text">Você olha para o seu perfil e ele parece um teste eterno. Troca de assunto toda semana. Sem identidade. Sem padrão. Sem resultado que justifique o esforço.</p>
+        </div>
+        <div class="dor-item">
+          <span class="dor-num">06</span>
+          <p class="dor-text">Você já pensou em desistir do Instagram. Mas sabe que seus clientes estão lá. E seus concorrentes também. Largar parece perder terreno.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FRASE ═══════════ -->
+  <section class="frase-sec">
+    <div class="container">
+      <blockquote>
+        "O Instagram não é difícil.<br>
+        <em>Ninguém te ensinou do jeito certo.</em>"
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROBLEMA REAL ═══════════ -->
+  <section class="metodo" style="background: var(--preto-card);">
+    <div class="container">
+      <div class="metodo-intro">
+        <div>
+          <div class="label">O diagnóstico</div>
+          <h2>O que está<br><strong>travando seu crescimento</strong></h2>
+        </div>
+      </div>
+
+      <div class="passos">
+
+        <div class="passo">
+          <div class="passo-num-wrap">
+            <span class="passo-num">01</span>
+          </div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem padrão</span>
+            <h3>Você troca de formato toda semana</h3>
+            <p>Segunda você faz um tutorial, quarta um bastidor, sexta uma dica rápida. Cada vídeo parece de um perfil diferente. O algoritmo não consegue entender quem você é. E nem o seu cliente.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num-wrap">
+            <span class="passo-num">02</span>
+          </div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem dados</span>
+            <h3>Você posta no achismo, não na estratégia</h3>
+            <p>Você decide o que postar pela intuição ou pelo que viu funcionar na conta dos outros. Mas o que funciona no perfil delas pode não funcionar no seu. Cada nicho, cada público, cada formato tem o seu padrão.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num-wrap">
+            <span class="passo-num">03</span>
+          </div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem repetição</span>
+            <h3>Quando acerta, você não repete</h3>
+            <p>Um vídeo vai bem. Você fica feliz. E na semana seguinte muda tudo de novo porque "já postou aquilo". O segredo de quem cresce é exatamente o oposto: encontrar o que funciona e repetir com consistência.</p>
+          </div>
+        </div>
+
+        <div class="passo">
+          <div class="passo-num-wrap">
+            <span class="passo-num">04</span>
+          </div>
+          <div class="passo-body">
+            <span class="passo-tag">Sem direção</span>
+            <h3>Você cresce seguidores, mas não cresce clientes</h3>
+            <p>Mesmo quando o perfil cresce um pouco, as vendas não acompanham. Porque crescer audiência sem uma estratégia conectada ao seu negócio é só vaidade. O Instagram precisa trabalhar para trazer quem vai comprar de você.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ VIRADA ═══════════ -->
+  <section class="analogia">
+    <div class="container">
+      <div class="analogia-grid">
+        <div>
+          <div class="label">A virada</div>
+          <h2>O que muda quando<br><strong>você encontra seu formato</strong></h2>
+          <p>Quando você descobre qual estrutura de vídeo funciona no seu perfil, com seu público, no seu nicho — tudo muda.</p>
+          <p>Você para de reinventar a roda toda semana. Para de gastar horas gravando algo que não vai a lugar nenhum. E começa a usar o Instagram de forma inteligente, mesmo fazendo tudo sozinha.</p>
+          <p><strong>Sem precisar de câmera profissional. Sem equipe. Sem passar o dia todo gravando.</strong></p>
+        </div>
+        <div>
+          <p class="analogia-frase">Menos tentativa e erro. Mais resultado com menos esforço.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PARA QUEM ═══════════ -->
+  <section class="para-quem">
+    <div class="container">
+      <div class="label">Para quem é</div>
+      <h2>Formato Campeão<br>é <strong>para você?</strong></h2>
+      <div class="pq-grid">
+        <div class="pq-card sim">
+          <h3>Para você</h3>
+          <ul class="pq-list">
+            <li>Tem negócio local e quer atrair mais clientes pelo Instagram</li>
+            <li>Trabalha sozinha ou com equipe pequena</li>
+            <li>Já posta Reels mas os resultados são imprevisíveis</li>
+            <li>Quer parar de perder tempo com conteúdo que não converte</li>
+            <li>Quer um método que funcione com a sua rotina corrida</li>
+            <li>Está cansada de tentar e não saber por que não funciona</li>
+          </ul>
+        </div>
+        <div class="pq-card nao">
+          <h3>Não é para você</h3>
+          <ul class="pq-list">
+            <li>Quer fórmula mágica que não exige nenhum esforço</li>
+            <li>Não tem negócio ou não vende nada pelo Instagram</li>
+            <li>Não quer aparecer nem gravar nenhum vídeo</li>
+            <li>Já tem estratégia clara e resultados consistentes</li>
+            <li>Procura agência ou alguém para fazer por você</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SUELLEN ═══════════ -->
+  <section class="suellen-sec">
+    <div class="container">
+      <div class="label label--light">Quem criou</div>
+      <div class="suellen-layout" style="grid-template-columns: 1fr;">
+        <div class="suellen-bio">
+          <h2><strong>Suellen</strong><br>Warmling</h2>
+          <p>Especialista em marketing e comunicação desde 2010. Atuou no marketing de grandes indústrias antes de se dedicar a ajudar empreendedores a vender pelo Instagram.</p>
+          <p>Criadora do <strong>Método Engrene</strong> e autora do livro <strong>"Apareça & Cresça"</strong>. Palestrante no Sebrae e em Associações Comerciais ao redor do Brasil.</p>
+          <div class="suellen-stats">
+            <div class="st"><strong>+35mil</strong><span>Empreendedores</span></div>
+            <div class="st"><strong>+40</strong><span>Países</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA FINAL ═══════════ -->
+  <section class="cta-sec" id="comprar">
+    <div class="cta-inner">
+      <div class="label" style="justify-content: center;">Garanta agora</div>
+      <h1 class="cta-titulo">
+        Formato<br><em>Campeão</em>
+      </h1>
+      <p class="cta-sub">A técnica prática para encontrar o formato que já funciona no seu perfil e crescer com consistência.</p>
+
+      <div class="preco-card">
+        <p class="preco-de">De R$ 97</p>
+        <p class="preco-por">Por apenas</p>
+        <div class="preco-valor">R$ 17</div>
+        <p class="preco-desc">Acesso imediato · 100% digital · PDF completo</p>
+      </div>
+
+      <div class="cta-btn-wrap">
+        <a href="https://pay.hotmart.com/T104454133F?checkoutMode=10" class="btn-cta-final">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Quero o Formato Campeão
+        </a>
+        <p class="garantia">Compra 100% segura · Acesso imediato após pagamento</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <p>
+      © 2026 Suellen Warmling ·
+      <a href="https://instagram.com/suellenwarmling" target="_blank">@suellenwarmling</a>
+    </p>
+  </footer>
+
+</body>
+</html>
